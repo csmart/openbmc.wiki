@@ -9,5 +9,5 @@ You don't have to build a complete image when developing applications.  You can 
 * Use the SDK:
 The previous step will ask you where to install the SDK.  In the installation directory will contain an environment setup script.  Source it:
 
-        . environment-setup-armv53-openbmc-linux-gnueabi
+        . environment-setup-armv5e-openbmc-linux-gnueabi
         make
