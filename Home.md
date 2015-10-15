@@ -26,3 +26,11 @@ $ cd openbmc
 $ TEMPLATECONF=meta-openbmc-machines/meta-openpower/meta-ibm/meta-palmetto/conf . oe-init-build-env
 $ obmc-phosphor-image
 ```
+
+Rebuilds & Reconfiguration
+========
+You can reconfigure your build by removing the build/conf dir:
+```
+rm -rf build/conf
+```
+and running `oe-init-build-env` again (possibly with `TEMPLATE_CONF` set).
